@@ -1,2 +1,5 @@
-# C-Programs-
+# include <stdio.h>
+main ()
+{
 C Programs with algorithms , flowchart and Source code 
+}
